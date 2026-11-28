@@ -1,0 +1,50 @@
+<!-- TODO (Integrante 2): Completar todos os campos do formulário + preview da imagem + estilização -->
+<div class="card shadow-sm">
+  <div class="card-header bg-white">
+    <h3 class="card-title text-xp mb-0">Detalhes / Edição da Experiência</h3>
+  </div>
+  <form (ngSubmit)="submit()" #experienciaForm="ngForm">
+    <div class="card-body">
+      <div class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label">Título</label>
+          <input type="text" class="form-control" name="titulo" [(ngModel)]="experiencia.titulo" required>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Categoria</label>
+          <select class="form-select" name="categoria" [(ngModel)]="experiencia.categoria" required>
+            <option value="">Selecione</option>
+            <option value="Gastronomia">Gastronomia</option>
+            <option value="Cultura">Cultura</option>
+            <option value="Lazer">Lazer</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Preço (R$)</label>
+          <input type="number" class="form-control" name="preco" [(ngModel)]="experiencia.preco" required>
+        </div>
+      </div>
+    </div>
+    <div class="card-footer d-flex gap-2">
+      <button type="submit" class="btn btn-primary" [disabled]="!experienciaForm.valid">Salvar</button>
+      <button type="button" class="btn btn-success" (click)="novaExperiencia(); experienciaForm.reset()">Nova Experiência</button>
+      <button type="button" class="btn btn-danger" (click)="abrirModal()">Excluir</button>
+    </div>
+  </form>
+</div>
+
+<!-- Modal de Confirmação Bootstrap (padrão dos slides do professor) -->
+<div class="modal" id="myModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h4 class="modal-title">Confirma a exclusão desta Experiência?</h4>
+        <button type="button" class="btn-close" (click)="fecharModal()"></button>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-danger" (click)="excluirExperiencia()">SIM</button>
+        <button type="button" class="btn btn-success" (click)="fecharModal()">NÃO</button>
+      </div>
+    </div>
+  </div>
+</div>

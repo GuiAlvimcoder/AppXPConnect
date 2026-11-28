@@ -1,0 +1,4 @@
+.nav-link.active {
+  color: var(--xp-primary) !important;
+  font-weight: 600;
+}

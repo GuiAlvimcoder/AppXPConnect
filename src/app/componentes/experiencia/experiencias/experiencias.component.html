@@ -1,0 +1,13 @@
+<!-- TODO (Integrante 2): Adicionar barra de busca/filtros por categoria e bairro -->
+<div class="py-3">
+  <h2 class="text-xp fw-bold mb-3">Explorar Experiências</h2>
+  <div class="row g-4">
+    @for (item of experiencias; track item.id) {
+      <div class="col-md-4">
+        <app-experiencias-item [experiencia]="item"></app-experiencias-item>
+      </div>
+    } @empty {
+      <p class="text-muted">Nenhuma experiência encontrada. Verifique se o JSON-Server está rodando na porta 3000.</p>
+    }
+  </div>
+</div>

@@ -1,0 +1,50 @@
+<!-- TODO (Integrante 3): Finalizar layout do protótipo (ilustração Mercado Central + upload de foto) -->
+<div class="row justify-content-center py-3">
+  <div class="col-md-9">
+    <div class="card shadow-sm p-4">
+      <h2 class="text-xp fw-bold mb-3">Cadastro de Empresa e Evento</h2>
+      <form (ngSubmit)="cadastrarEvento()" #empresaForm="ngForm">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Nome da Empresa *</label>
+            <input type="text" class="form-control" name="empresa" [(ngModel)]="experiencia.empresa" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Título da Experiência *</label>
+            <input type="text" class="form-control" name="titulo" [(ngModel)]="experiencia.titulo" required>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Categoria *</label>
+            <select class="form-select" name="categoria" [(ngModel)]="experiencia.categoria" required>
+              <option value="">Selecione</option>
+              <option value="Gastronomia">Gastronomia</option>
+              <option value="Cultura">Cultura</option>
+              <option value="Lazer">Lazer</option>
+            </select>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Bairro / Região *</label>
+            <input type="text" class="form-control" name="bairro" [(ngModel)]="experiencia.bairro" placeholder="Ex: Centro, Pampulha" required>
+          </div>
+          <div class="col-md-4">
+            <label class="form-label">Preço (R$)</label>
+            <input type="number" class="form-control" name="preco" [(ngModel)]="experiencia.preco" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Data *</label>
+            <input type="date" class="form-control" name="data" [(ngModel)]="experiencia.data" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Horário *</label>
+            <input type="text" class="form-control" name="horario" [(ngModel)]="experiencia.horario" placeholder="Ex: 14:00" required>
+          </div>
+          <div class="col-12">
+            <label class="form-label">Descrição *</label>
+            <textarea class="form-control" rows="3" name="descricao" [(ngModel)]="experiencia.descricao" required></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-dark w-100 mt-4" [disabled]="!empresaForm.valid">Cadastrar Evento</button>
+      </form>
+    </div>
+  </div>
+</div>

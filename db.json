@@ -1,0 +1,62 @@
+{
+  "experiencias": [
+    {
+      "id": "1",
+      "titulo": "Tour Gastronômico no Mercado Central de BH",
+      "categoria": "Gastronomia",
+      "bairro": "Centro",
+      "descricao": "Degustação guiada de queijos artesanais da Canastra, doces mineiros, café especial e cachaças tradicionais com produtores locais.",
+      "data": "2026-12-06",
+      "horario": "10:00",
+      "preco": 85,
+      "imagem": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800",
+      "empresa": "Sabores de Minas"
+    },
+    {
+      "id": "2",
+      "titulo": "Circuito Cultural da Pampulha",
+      "categoria": "Cultura",
+      "bairro": "Pampulha",
+      "descricao": "Caminhada guiada pelo Conjunto Moderno da Pampulha, passando pela Igrejinha de São Francisco de Assis, Casa do Baile e Museu de Arte.",
+      "data": "2026-12-07",
+      "horario": "09:00",
+      "preco": 0,
+      "imagem": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=800",
+      "empresa": "BH Cultural Tours"
+    },
+    {
+      "id": "3",
+      "titulo": "Feira Hippie & Oficina de Artesanato",
+      "categoria": "Lazer",
+      "bairro": "Centro",
+      "descricao": "Vivência prática com artesãos locais na tradicional Feira da Afonso Pena, conhecendo técnicas manuais e história do artesanato mineiro.",
+      "data": "2026-12-13",
+      "horario": "08:30",
+      "preco": 45,
+      "imagem": "https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=800",
+      "empresa": "Coletivo Criativo BH"
+    },
+    {
+      "id": "4",
+      "titulo": "Oficina de Cerâmica Artesanal em Santa Tereza",
+      "categoria": "Cultura",
+      "bairro": "Santa Tereza",
+      "descricao": "Coloque a mão na massa em um ateliê independente no bairro mais boêmio de BH, modelando sua própria peça de cerâmica.",
+      "data": "2026-12-14",
+      "horario": "14:00",
+      "preco": 120,
+      "imagem": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=800",
+      "empresa": "Ateliê Barro & Arte"
+    }
+  ],
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "João Victor de Oliveira Pinto",
+      "email": "joao@xpconnect.com.br",
+      "telefone": "(31) 99999-1111",
+      "senha": "123",
+      "interesses": "Gastronomia, Cultura"
+    }
+  ]
+}

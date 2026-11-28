@@ -1,0 +1,40 @@
+<!-- TODO (Integrante 3): Finalizar layout do protótipo (ilustração Pampulha + checkboxes de interesses) -->
+<div class="row justify-content-center py-3">
+  <div class="col-md-8">
+    <div class="card shadow-sm p-4">
+      <h2 class="text-xp fw-bold mb-3">Cadastro de Usuário</h2>
+      <form (ngSubmit)="cadastrarUsuario()" #usuarioForm="ngForm">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Nome completo *</label>
+            <input type="text" class="form-control" name="nome" [(ngModel)]="usuario.nome" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">E-mail *</label>
+            <input type="email" class="form-control" name="email" [(ngModel)]="usuario.email" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Telefone</label>
+            <input type="tel" class="form-control" name="telefone" [(ngModel)]="usuario.telefone" placeholder="(31) 99999-9999">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Interesses</label>
+            <input type="text" class="form-control" name="interesses" [(ngModel)]="usuario.interesses" placeholder="Ex: Cultura, Gastronomia">
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Senha *</label>
+            <input type="password" class="form-control" name="senha" [(ngModel)]="usuario.senha" required>
+          </div>
+          <div class="col-md-6">
+            <label class="form-label">Confirmar senha *</label>
+            <input type="password" class="form-control" name="confirmarSenha" [(ngModel)]="confirmarSenha" required>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-dark w-100 mt-4" [disabled]="!usuarioForm.valid">Criar Conta</button>
+        <p class="text-center small mt-3 mb-0">
+          Já possui uma conta? <a routerLink="/login" class="text-xp">Fazer login</a>
+        </p>
+      </form>
+    </div>
+  </div>
+</div>
